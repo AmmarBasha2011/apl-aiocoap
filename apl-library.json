@@ -3,7 +3,7 @@
  "package": "aiocoap",
  "version": "1.0.0",
  "title": "مكتبة aiocoap للغة APL",
- "description": "مكتبة aiocoap للغة APL. كلمات عربية للغة APL تلف حزمة aiocoap.",
+ "description": "بروتوكول CoAP بأسماء عربية: أنواع الرسائل وأكوادها وحمولاتها.",
  "entry": "aiocoap_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
